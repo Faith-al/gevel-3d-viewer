@@ -1,0 +1,7 @@
+{
+  "splat": "scans/voorbeeld.splat",
+  "upAxis": "z",
+  "start": "origin",
+  "eyeHeight": 0.2,
+  "walkSpeed": 2.5
+}
