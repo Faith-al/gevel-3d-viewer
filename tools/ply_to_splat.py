@@ -71,7 +71,7 @@ def main():
 
     scale = np.exp(np.stack([v["scale_0"], v["scale_1"], v["scale_2"]], 1)).astype(np.float32)
     # Belangrijkste splats eerst (groot en ondoorzichtig)
-    importance = np.prod(scale, axis=1) * alpha
+    importance = np.cbrt(np.prod(scale, axis=1)) * alpha
     order = np.argsort(-importance)
     if a.max_count and len(order) > a.max_count:
         order = order[: a.max_count]

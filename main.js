@@ -6,7 +6,7 @@ import { SparkRenderer, SplatMesh } from "@sparkjsdev/spark";
 const $ = (id) => document.getElementById(id);
 
 // ---------- Instellingen ----------
-const defaults = { splat: "scans/voorbeeld.splat", upAxis: "z", eyeHeight: 0.2, walkSpeed: 2.5, start: "origin" };
+const defaults = { splat: "scans/gevel.splat", upAxis: "z", eyeHeight: 0.2, walkSpeed: 2.5, start: "origin" };
 let config = { ...defaults };
 try {
   const res = await fetch("config.json", { cache: "no-store" });
